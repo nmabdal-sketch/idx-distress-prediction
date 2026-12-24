@@ -1,0 +1,17 @@
+quantity,value
+holdout_distressed_t_who_stayed,157/204
+holdout_not_distressed_t_who_became,60/544
+development_rate_if_distressed_t,0.7825
+development_rate_if_not_distressed_t,0.1077
+out_of_fold_brier_Logistic Regression,0.1219
+out_of_fold_brier_Random Forest,0.1056
+out_of_fold_brier_XGBoost,0.1064
+z_grey_as_distressed_recall,0.5668
+z_grey_as_distressed_f1,0.5245
+rf_minus_status_f1_ci_low,-0.0187
+rf_minus_status_f1_ci_high,0.0167
+fy2024_distressed_without_fy2025_label,15/219
+fy2024_not_distressed_without_fy2025_label,11/555
+fy2021_missing_interest_expense,638/644
+holdout_missing_interest_expense,50/748
+holdout_spearman_roa_x3,0.9899
