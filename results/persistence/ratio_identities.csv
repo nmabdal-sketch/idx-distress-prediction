@@ -1,0 +1,5 @@
+item,value
+"X4 = (1 - L)/L before winsorizing, share within 0.1%",1.0
+same after winsorizing,0.983957219251337
+Spearman leverage-X4,-0.9999999999999999
+Spearman ROA-X3,0.9899205713137637

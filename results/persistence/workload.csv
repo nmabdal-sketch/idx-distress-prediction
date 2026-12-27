@@ -1,0 +1,136 @@
+outcome_year,model,ratio,flagged,continuing,new,false_alarm
+2023,Altman Z″-Score,1,24,21,0,3
+2023,Altman Z″-Score,3,494,123,36,335
+2023,Altman Z″-Score,5,630,128,50,452
+2023,Altman Z″-Score,10,656,132,55,469
+2023,Altman Z″-Score,15,659,132,55,472
+2023,Re-estimated Z″ ratios,1,115,92,0,23
+2023,Re-estimated Z″ ratios,3,268,132,24,112
+2023,Re-estimated Z″ ratios,5,374,135,39,200
+2023,Re-estimated Z″ ratios,10,487,136,48,303
+2023,Re-estimated Z″ ratios,15,526,136,50,340
+2023,ROA only,1,108,88,0,20
+2023,ROA only,3,294,128,31,135
+2023,ROA only,5,392,129,41,222
+2023,ROA only,10,504,131,50,323
+2023,ROA only,15,540,131,51,358
+2023,Current status,1,182,137,0,45
+2023,Current status,3,182,137,0,45
+2023,Current status,5,182,137,0,45
+2023,Current status,10,676,137,56,483
+2023,Current status,15,676,137,56,483
+2023,ROA + status,1,173,128,0,45
+2023,ROA + status,3,177,132,0,45
+2023,ROA + status,5,299,132,31,136
+2023,ROA + status,10,531,133,51,347
+2023,ROA + status,15,597,133,53,411
+2023,ROA × status,1,176,131,0,45
+2023,ROA × status,3,187,133,5,49
+2023,ROA × status,5,331,133,36,162
+2023,ROA × status,10,481,137,49,295
+2023,ROA × status,15,534,137,51,346
+2023,Logistic Regression,1,114,90,0,24
+2023,Logistic Regression,3,280,135,26,119
+2023,Logistic Regression,5,388,136,40,212
+2023,Logistic Regression,10,497,136,50,311
+2023,Logistic Regression,15,530,136,50,344
+2023,Random Forest,1,152,116,1,35
+2023,Random Forest,3,252,136,24,92
+2023,Random Forest,5,299,137,35,127
+2023,Random Forest,10,396,137,44,215
+2023,Random Forest,15,444,137,47,260
+2023,XGBoost,1,154,117,4,33
+2023,XGBoost,3,239,133,21,85
+2023,XGBoost,5,317,137,29,151
+2023,XGBoost,10,429,137,41,251
+2023,XGBoost,15,490,137,45,308
+2024,Altman Z″-Score,1,35,32,0,3
+2024,Altman Z″-Score,3,506,139,33,334
+2024,Altman Z″-Score,5,658,152,46,460
+2024,Altman Z″-Score,10,694,156,47,491
+2024,Altman Z″-Score,15,700,156,48,496
+2024,Re-estimated Z″ ratios,1,107,97,0,10
+2024,Re-estimated Z″ ratios,3,324,164,28,132
+2024,Re-estimated Z″ ratios,5,445,164,42,239
+2024,Re-estimated Z″ ratios,10,580,164,47,369
+2024,Re-estimated Z″ ratios,15,619,164,47,408
+2024,ROA only,1,103,94,0,9
+2024,ROA only,3,345,158,33,154
+2024,ROA only,5,481,161,41,279
+2024,ROA only,10,603,163,46,394
+2024,ROA only,15,640,163,46,431
+2024,Current status,1,189,164,0,25
+2024,Current status,3,189,164,0,25
+2024,Current status,5,189,164,0,25
+2024,Current status,10,722,164,50,508
+2024,Current status,15,722,164,50,508
+2024,ROA + status,1,189,164,0,25
+2024,ROA + status,3,189,164,0,25
+2024,ROA + status,5,189,164,0,25
+2024,ROA + status,10,637,164,46,427
+2024,ROA + status,15,698,164,47,487
+2024,ROA × status,1,189,164,0,25
+2024,ROA × status,3,189,164,0,25
+2024,ROA × status,5,352,164,33,155
+2024,ROA × status,10,521,164,43,314
+2024,ROA × status,15,588,164,45,379
+2024,Logistic Regression,1,118,105,1,12
+2024,Logistic Regression,3,300,162,26,112
+2024,Logistic Regression,5,442,164,40,238
+2024,Logistic Regression,10,583,164,46,373
+2024,Logistic Regression,15,622,164,47,411
+2024,Random Forest,1,172,150,1,21
+2024,Random Forest,3,283,164,25,94
+2024,Random Forest,5,341,164,35,142
+2024,Random Forest,10,428,164,40,224
+2024,Random Forest,15,486,164,43,279
+2024,XGBoost,1,181,144,8,29
+2024,XGBoost,3,278,164,25,89
+2024,XGBoost,5,331,164,32,135
+2024,XGBoost,10,460,164,40,256
+2024,XGBoost,15,536,164,47,325
+2025,Altman Z″-Score,1,25,22,0,3
+2025,Altman Z″-Score,3,534,130,41,363
+2025,Altman Z″-Score,5,691,149,54,488
+2025,Altman Z″-Score,10,721,152,56,513
+2025,Altman Z″-Score,15,729,152,57,520
+2025,Re-estimated Z″ ratios,1,137,112,0,25
+2025,Re-estimated Z″ ratios,3,332,157,33,142
+2025,Re-estimated Z″ ratios,5,457,157,49,251
+2025,Re-estimated Z″ ratios,10,571,157,58,356
+2025,Re-estimated Z″ ratios,15,623,157,58,408
+2025,ROA only,1,133,108,0,25
+2025,ROA only,3,363,153,41,169
+2025,ROA only,5,490,155,54,281
+2025,ROA only,10,610,157,58,395
+2025,ROA only,15,650,157,58,435
+2025,Current status,1,204,157,0,47
+2025,Current status,3,204,157,0,47
+2025,Current status,5,204,157,0,47
+2025,Current status,10,748,157,60,531
+2025,Current status,15,748,157,60,531
+2025,ROA + status,1,203,157,0,46
+2025,ROA + status,3,203,157,0,46
+2025,ROA + status,5,204,157,0,47
+2025,ROA + status,10,636,157,58,421
+2025,ROA + status,15,713,157,60,496
+2025,ROA × status,1,203,157,0,46
+2025,ROA × status,3,204,157,0,47
+2025,ROA × status,5,335,157,35,143
+2025,ROA × status,10,541,157,57,327
+2025,ROA × status,15,624,157,58,409
+2025,Logistic Regression,1,140,114,0,26
+2025,Logistic Regression,3,324,157,32,135
+2025,Logistic Regression,5,447,157,46,244
+2025,Logistic Regression,10,574,157,58,359
+2025,Logistic Regression,15,625,157,58,410
+2025,Random Forest,1,196,151,1,44
+2025,Random Forest,3,260,157,14,89
+2025,Random Forest,5,317,157,30,130
+2025,Random Forest,10,411,157,44,210
+2025,Random Forest,15,471,157,47,267
+2025,XGBoost,1,196,149,3,44
+2025,XGBoost,3,261,157,14,90
+2025,XGBoost,5,328,157,31,140
+2025,XGBoost,10,431,157,43,231
+2025,XGBoost,15,483,157,49,277

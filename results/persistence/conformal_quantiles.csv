@@ -1,0 +1,113 @@
+outcome_year,model,scheme,alpha,outcome,status,n_g,k_g,q_g
+2025,Random Forest,Marginal,0.05,any,any,722,687,0.736154261043967
+2025,Random Forest,Marginal,0.1,any,any,722,651,0.5516156803436213
+2025,Random Forest,Marginal,0.15,any,any,722,615,0.44903745106802395
+2025,Random Forest,Marginal,0.2,any,any,722,579,0.36046458552340865
+2025,Random Forest,Class-conditional,0.05,0,any,508,484,0.48174642647514165
+2025,Random Forest,Class-conditional,0.05,1,any,214,205,0.9382845534095534
+2025,Random Forest,Class-conditional,0.1,0,any,508,459,0.3682421693373704
+2025,Random Forest,Class-conditional,0.1,1,any,214,194,0.807087591502065
+2025,Random Forest,Class-conditional,0.15,0,any,508,433,0.2726835677938616
+2025,Random Forest,Class-conditional,0.15,1,any,214,183,0.6951585858671772
+2025,Random Forest,Class-conditional,0.2,0,any,508,408,0.23306252081252077
+2025,Random Forest,Class-conditional,0.2,1,any,214,172,0.6204507891059748
+2025,Random Forest,Class × current status,0.05,0,0,483,460,0.38038051289096175
+2025,Random Forest,Class × current status,0.05,0,1,25,25,0.9712453934953935
+2025,Random Forest,Class × current status,0.05,1,0,50,49,0.9751260267510268
+2025,Random Forest,Class × current status,0.05,1,1,164,157,0.5413951454319104
+2025,Random Forest,Class × current status,0.1,0,0,483,436,0.2968857652065856
+2025,Random Forest,Class × current status,0.1,0,1,25,24,0.9307770502917563
+2025,Random Forest,Class × current status,0.1,1,0,50,46,0.9583517408517409
+2025,Random Forest,Class × current status,0.1,1,1,164,149,0.4907497709735563
+2025,Random Forest,Class × current status,0.15,0,0,483,412,0.23591596323639674
+2025,Random Forest,Class × current status,0.15,0,1,25,23,0.8689547369841488
+2025,Random Forest,Class × current status,0.15,1,0,50,44,0.9528018278018278
+2025,Random Forest,Class × current status,0.15,1,1,164,141,0.4508341998888671
+2025,Random Forest,Class × current status,0.2,0,0,483,388,0.19571454797925358
+2025,Random Forest,Class × current status,0.2,0,1,25,21,0.8192482744007511
+2025,Random Forest,Class × current status,0.2,1,0,50,41,0.9382845534095534
+2025,Random Forest,Class × current status,0.2,1,1,164,132,0.39186641395813215
+2025,ROA × status,Marginal,0.05,any,any,722,687,0.7707857636514422
+2025,ROA × status,Marginal,0.1,any,any,722,651,0.7037909298441666
+2025,ROA × status,Marginal,0.15,any,any,722,615,0.29225533045498275
+2025,ROA × status,Marginal,0.2,any,any,722,579,0.28001649562937503
+2025,ROA × status,Class-conditional,0.05,0,any,508,484,0.7025778452020787
+2025,ROA × status,Class-conditional,0.05,1,any,214,205,0.8715834208057717
+2025,ROA × status,Class-conditional,0.1,0,any,508,459,0.22950341155397602
+2025,ROA × status,Class-conditional,0.1,1,any,214,194,0.8019616092464441
+2025,ROA × status,Class-conditional,0.15,0,any,508,433,0.214701021927314
+2025,ROA × status,Class-conditional,0.15,1,any,214,183,0.7717217672453395
+2025,ROA × status,Class-conditional,0.2,0,any,508,408,0.2012605343709024
+2025,ROA × status,Class-conditional,0.2,1,any,214,172,0.7645154691356754
+2025,ROA × status,Class × current status,0.05,0,0,483,460,0.23002740045100234
+2025,ROA × status,Class × current status,0.05,0,1,25,25,0.7802948463305591
+2025,ROA × status,Class × current status,0.05,1,0,50,49,0.9999167792802662
+2025,ROA × status,Class × current status,0.05,1,1,164,157,0.3008704194106917
+2025,ROA × status,Class × current status,0.1,0,0,483,436,0.21644670072231298
+2025,ROA × status,Class × current status,0.1,0,1,25,24,0.7478060518736561
+2025,ROA × status,Class × current status,0.1,1,0,50,46,0.9465561238504402
+2025,ROA × status,Class × current status,0.1,1,1,164,149,0.2984644069477085
+2025,ROA × status,Class × current status,0.15,0,0,483,412,0.20288509913375752
+2025,ROA × status,Class × current status,0.15,0,1,25,23,0.7384052844186754
+2025,ROA × status,Class × current status,0.15,1,0,50,44,0.9140053085195347
+2025,ROA × status,Class × current status,0.15,1,1,164,141,0.2948771508797846
+2025,ROA × status,Class × current status,0.2,0,0,483,388,0.1881658233787633
+2025,ROA × status,Class × current status,0.2,0,1,25,21,0.7374979076584186
+2025,ROA × status,Class × current status,0.2,1,0,50,41,0.8715834208057717
+2025,ROA × status,Class × current status,0.2,1,1,164,132,0.29225533045498275
+2024,Random Forest,Marginal,0.05,any,any,676,644,0.8373831532846239
+2024,Random Forest,Marginal,0.1,any,any,676,610,0.6908182435211847
+2024,Random Forest,Marginal,0.15,any,any,676,576,0.5284517199089181
+2024,Random Forest,Marginal,0.2,any,any,676,542,0.39742012265340454
+2024,Random Forest,Class-conditional,0.05,0,any,483,460,0.6621753352083073
+2024,Random Forest,Class-conditional,0.05,1,any,193,185,0.9611092668769139
+2024,Random Forest,Class-conditional,0.1,0,any,483,436,0.3944109523689243
+2024,Random Forest,Class-conditional,0.1,1,any,193,175,0.8571461401343753
+2024,Random Forest,Class-conditional,0.15,0,any,483,412,0.29107183568065864
+2024,Random Forest,Class-conditional,0.15,1,any,193,165,0.7905675086007902
+2024,Random Forest,Class-conditional,0.2,0,any,483,388,0.2367331620649732
+2024,Random Forest,Class-conditional,0.2,1,any,193,156,0.721728817664963
+2024,Random Forest,Class × current status,0.05,0,0,438,418,0.3218606605125178
+2024,Random Forest,Class × current status,0.05,0,1,45,44,0.9721298234445294
+2024,Random Forest,Class × current status,0.05,1,0,56,55,0.995876911976912
+2024,Random Forest,Class × current status,0.05,1,1,137,132,0.6955027581379747
+2024,Random Forest,Class × current status,0.1,0,0,438,396,0.26323930589534283
+2024,Random Forest,Class × current status,0.1,0,1,45,42,0.9371981311172488
+2024,Random Forest,Class × current status,0.1,1,0,56,52,0.9915359362859363
+2024,Random Forest,Class × current status,0.1,1,1,137,125,0.5681443605070535
+2024,Random Forest,Class × current status,0.15,0,0,438,374,0.19531666555838367
+2024,Random Forest,Class × current status,0.15,0,1,45,40,0.9026929418620595
+2024,Random Forest,Class × current status,0.15,1,0,56,49,0.9736703796203796
+2024,Random Forest,Class × current status,0.15,1,1,137,118,0.4882275546349073
+2024,Random Forest,Class × current status,0.2,0,0,438,352,0.15391613341079313
+2024,Random Forest,Class × current status,0.2,0,1,45,37,0.8418576921788222
+2024,Random Forest,Class × current status,0.2,1,0,56,46,0.9299138096939181
+2024,Random Forest,Class × current status,0.2,1,1,137,111,0.42571310894987313
+2024,ROA × status,Marginal,0.05,any,any,676,644,0.8186511151624963
+2024,ROA × status,Marginal,0.1,any,any,676,610,0.7530345351847526
+2024,ROA × status,Marginal,0.15,any,any,676,576,0.6246200115838901
+2024,ROA × status,Marginal,0.2,any,any,676,542,0.3493595781030443
+2024,ROA × status,Class-conditional,0.05,0,any,483,460,0.6584897505670236
+2024,ROA × status,Class-conditional,0.05,1,any,193,185,0.911605255906077
+2024,ROA × status,Class-conditional,0.1,0,any,483,436,0.24670195167782416
+2024,ROA × status,Class-conditional,0.1,1,any,193,175,0.8681521199597678
+2024,ROA × status,Class-conditional,0.15,0,any,483,412,0.22932578695811978
+2024,ROA × status,Class-conditional,0.15,1,any,193,165,0.8186511151624963
+2024,ROA × status,Class-conditional,0.2,0,any,483,388,0.21029511037508275
+2024,ROA × status,Class-conditional,0.2,1,any,193,156,0.7888661248569675
+2024,ROA × status,Class × current status,0.05,0,0,438,418,0.23280575608054088
+2024,ROA × status,Class × current status,0.05,0,1,45,44,0.9487534036082107
+2024,ROA × status,Class × current status,0.05,1,0,56,55,0.9904268246484613
+2024,ROA × status,Class × current status,0.05,1,1,137,132,0.5556981726794414
+2024,ROA × status,Class × current status,0.1,0,0,438,396,0.216744015967145
+2024,ROA × status,Class × current status,0.1,0,1,45,42,0.8574310451984746
+2024,ROA × status,Class × current status,0.1,1,0,56,52,0.9529566080159539
+2024,ROA × status,Class × current status,0.1,1,1,137,125,0.37254660432904585
+2024,ROA × status,Class × current status,0.15,0,0,438,374,0.20260747546092484
+2024,ROA × status,Class × current status,0.15,0,1,45,40,0.774020182847435
+2024,ROA × status,Class × current status,0.15,1,0,56,49,0.9116600617198283
+2024,ROA × status,Class × current status,0.15,1,1,137,118,0.36641021240880356
+2024,ROA × status,Class × current status,0.2,0,0,438,352,0.18728967301307842
+2024,ROA × status,Class × current status,0.2,0,1,45,37,0.7596350984123205
+2024,ROA × status,Class × current status,0.2,1,0,56,46,0.903008167136734
+2024,ROA × status,Class × current status,0.2,1,1,137,111,0.3575947806433649

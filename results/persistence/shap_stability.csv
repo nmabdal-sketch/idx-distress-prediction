@@ -1,0 +1,83 @@
+spec,kind,item,value
+origin FY2023,ratio,X1,0.013654278713493768
+origin FY2023,ratio,X2,0.07364508986296144
+origin FY2023,ratio,X3c,0.1059877556461122
+origin FY2023,ratio,X4,0.015309035490149255
+origin FY2023,ratio,ROA,0.09572237430015998
+origin FY2023,ratio,leverage,0.016109245660303757
+origin FY2023,ratio,current_ratio,0.015680541840730425
+origin FY2023,group,"Profitability (ROA, X₃)",0.1993125572070104
+origin FY2023,group,Retained earnings (X₂),0.07364508986296144
+origin FY2023,group,"Capital structure (leverage, X₄)",0.03137138772036432
+origin FY2023,group,"Liquidity (X₁, current ratio)",0.025781803390043483
+origin FY2024,ratio,X1,0.016099976040741763
+origin FY2024,ratio,X2,0.058423795262800886
+origin FY2024,ratio,X3c,0.08930587923283835
+origin FY2024,ratio,X4,0.017456954887358635
+origin FY2024,ratio,ROA,0.11340362235593578
+origin FY2024,ratio,leverage,0.015808354588311996
+origin FY2024,ratio,current_ratio,0.016771575878817512
+origin FY2024,group,"Profitability (ROA, X₃)",0.2001339426365609
+origin FY2024,group,Retained earnings (X₂),0.058423795262800886
+origin FY2024,group,"Capital structure (leverage, X₄)",0.03306240143229102
+origin FY2024,group,"Liquidity (X₁, current ratio)",0.029744603773980086
+origin FY2025,ratio,X1,0.012878170957111506
+origin FY2025,ratio,X2,0.05819445535246943
+origin FY2025,ratio,X3c,0.09960095739790938
+origin FY2025,ratio,X4,0.014816844459040699
+origin FY2025,ratio,ROA,0.11990942339270974
+origin FY2025,ratio,leverage,0.015020965249730803
+origin FY2025,ratio,current_ratio,0.012818556164272606
+origin FY2025,group,"Profitability (ROA, X₃)",0.21842886479741494
+origin FY2025,group,Retained earnings (X₂),0.05819445535246943
+origin FY2025,group,"Capital structure (leverage, X₄)",0.029772398786002182
+origin FY2025,group,"Liquidity (X₁, current ratio)",0.02333430095895361
+without ROA,ratio,X1,0.014186607723017577
+without ROA,ratio,X2,0.07699086117827264
+without ROA,ratio,X3c,0.1925449477801471
+without ROA,ratio,X4,0.018484908213731256
+without ROA,ratio,leverage,0.017374072299261575
+without ROA,ratio,current_ratio,0.0148112289958361
+without ROA,group,"Profitability (ROA, X₃)",0.1925449477801471
+without ROA,group,Retained earnings (X₂),0.07699086117827264
+without ROA,group,"Capital structure (leverage, X₄)",0.03574305480296236
+without ROA,group,"Liquidity (X₁, current ratio)",0.025626001096372593
+without X3,ratio,X1,0.01371604586330183
+without X3,ratio,X2,0.07771519949673751
+without X3,ratio,X4,0.01828346852742134
+without X3,ratio,ROA,0.19631347107716055
+without X3,ratio,leverage,0.016393282898144117
+without X3,ratio,current_ratio,0.014596825098811389
+without X3,group,"Profitability (ROA, X₃)",0.19631347107716055
+without X3,group,Retained earnings (X₂),0.07771519949673751
+without X3,group,"Capital structure (leverage, X₄)",0.03449419473928745
+without X3,group,"Liquidity (X₁, current ratio)",0.02497752008294849
+without leverage,ratio,X1,0.015853405859973142
+without leverage,ratio,X2,0.05655994818959767
+without leverage,ratio,X3c,0.10037257099716539
+without leverage,ratio,X4,0.019620170909296412
+without leverage,ratio,ROA,0.12552489683925405
+without leverage,ratio,current_ratio,0.013771848921739797
+without leverage,group,"Profitability (ROA, X₃)",0.2246831598157511
+without leverage,group,Retained earnings (X₂),0.05655994818959767
+without leverage,group,"Capital structure (leverage, X₄)",0.019620170909296412
+without leverage,group,"Liquidity (X₁, current ratio)",0.027266696015723933
+without X4,ratio,X1,0.015678377937737954
+without X4,ratio,X2,0.05880109182948883
+without X4,ratio,X3c,0.10219688507653563
+without X4,ratio,ROA,0.12257651407338242
+without X4,ratio,leverage,0.020024027356717416
+without X4,ratio,current_ratio,0.013251739843303089
+without X4,group,"Profitability (ROA, X₃)",0.22364511503757029
+without X4,group,Retained earnings (X₂),0.05880109182948883
+without X4,group,"Capital structure (leverage, X₄)",0.020024027356717416
+without X4,group,"Liquidity (X₁, current ratio)",0.02642888561148517
+without X3 and X4,ratio,X1,0.016487640006590153
+without X3 and X4,ratio,X2,0.0779240962987906
+without X3 and X4,ratio,ROA,0.2057792817852057
+without X3 and X4,ratio,leverage,0.02321279323412942
+without X3 and X4,ratio,current_ratio,0.0156425744514838
+without X3 and X4,group,"Profitability (ROA, X₃)",0.2057792817852057
+without X3 and X4,group,Retained earnings (X₂),0.0779240962987906
+without X3 and X4,group,"Capital structure (leverage, X₄)",0.02321279323412942
+without X3 and X4,group,"Liquidity (X₁, current ratio)",0.02869369037838518
