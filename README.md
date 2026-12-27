@@ -10,44 +10,47 @@ The repository contains the analysis code, the derived analytical dataset, and
 the scripts that document how the raw financial statements were retrieved and
 parsed.
 
-**Version note.** Scripts `04` and `05` produce the results of the current
-manuscript. Script `02` and the files directly under `results/`, together with
-`figures/fig_*.png`, belong to the earlier specification (v1.0.0) and are kept
-for transparency.
+**Version note.** Scripts `06` and `07` produce the main results and the figures
+of the current manuscript. Script `04` provides the shared functions and the
+sensitivity checks (SMOTE, X₃ as parsed, FY2021 excluded, lagged income).
+Scripts `02` and `05`, the files directly under `results/`, and the image files
+directly under `figures/` belong to earlier versions (v1.0.0 and v2.0.0) and
+are kept for transparency.
 
 ---
 
 ## What the current analysis does
 
 - Labels a firm distressed if it reports **negative net income or negative
-  total equity in year *t*+1**, defined independently of the Z″-Score.
-- Develops the models on predictor years FY2021–FY2023 (*n* = 2,028) and
-  evaluates them on a **temporal hold-out** (FY2024 predictors → FY2025
-  outcomes, *n* = 748).
-- Compares ML with the published Z″-Score, a logistic model on the four
-  Z″ ratios, ROA alone, and a rule that flags firms already in distress.
+  total equity in year *t*+1**.
+- Asks how much ML adds **beyond outcome persistence**: the main reference is a
+  logistic model with ROA, current distress status, and their interaction
+  (`ROA × status`).
+- Evaluates all models at **three forecast origins** (outcomes FY2023, FY2024,
+  FY2025; 2,146 test observations), with a bootstrap that resamples firms.
 - Reports **new distress** (firms not distressed in the predictor year)
-  separately from continuing distress.
-- Assesses calibration (with and without SMOTE), expected decision cost, and
-  conformal prediction sets by firm group.
-- Repeats the evaluation at three rolling forecast origins and under
-  alternative specifications.
-- Interprets the Random Forest with **TreeExplainer SHAP**.
+  separately, including the share of new cases found under a review budget.
+- Compares probability quality before and after recalibration, expected decision
+  cost, review workload, and conformal prediction sets by transition group.
+- Checks five outcome scenarios, the Altman coefficients and the X₃ definition
+  separately, and the redundancy of related ratios.
 
-The hold-out year had already been used to evaluate the earlier specification,
-so it is not a fully blind test of the current one.
+Test results from earlier versions were known when later analyses were added,
+so the analysis is exploratory.
 
-## Headline results (hold-out, FY2024 → FY2025)
+## Headline results (mean of three outcome years)
 
-| Predictor | ROC-AUC, all 748 firms | ROC-AUC, 544 firms not yet distressed |
-|---|---|---|
-| Altman Z″-Score | 0.684 | 0.504 |
-| Re-estimated Z″ ratios | 0.892 | 0.753 |
-| ROA only | 0.883 | 0.765 |
-| Current-status rule | 0.817 | 0.500 |
-| Logistic Regression | 0.891 | 0.756 |
-| Random Forest | 0.890 | 0.741 |
-| XGBoost | 0.890 | 0.744 |
+| Predictor | ROC-AUC, all firms | ROC-AUC, firms not yet distressed | New cases found, top 10% reviewed |
+|---|---|---|---|
+| Altman Z″-Score | 0.706 | 0.534 | 15% |
+| ROA only | 0.878 | 0.753 | 32% |
+| ROA × status | 0.895 | 0.753 | 32% |
+| Logistic Regression | 0.887 | 0.738 | 24% |
+| Random Forest | 0.899 | 0.756 | 30% |
+| XGBoost | 0.894 | 0.745 | 29% |
+
+Random Forest minus `ROA × status`: +0.004 [−0.005, 0.013] for all firms and
++0.002 [−0.029, 0.035] for firms not yet distressed (95% CI).
 
 ---
 
@@ -57,41 +60,37 @@ so it is not a fully blind test of the current one.
 idx-distress-prediction/
 ├── README.md
 ├── requirements.txt
-├── LICENSE                        MIT
-├── data/
-│   ├── panel_xlsx.csv             firm-year records parsed from .xlsx statements
-│   ├── panel_xbrl.csv             records recovered from XBRL (39 corrupt .xlsx)
-│   └── README_data.md             data provenance and what is / isn't shared
+├── LICENSE                          MIT
+├── data/                            derived panel and data documentation
 ├── scripts/
-│   ├── 00_download.py             retrieve raw statements from IDX (optional)
-│   ├── 01a_parse_xlsx.py          .xlsx → panel_xlsx.csv
-│   ├── 01b_parse_xbrl.py          XBRL  → panel_xbrl.csv
-│   ├── 02_run_analysis.py         earlier specification (v1.0.0)
-│   ├── 04_extended_analysis.py    current analysis → results/extended/
-│   └── 05_figures.py              Figures 1–7 → figures/
-├── results/                       earlier results (v1.0.0)
-│   └── extended/                  current results
-└── figures/                       Figure_1–7 (current); fig_* (v1.0.0)
+│   ├── 00_download.py, 01a_parse_xlsx.py, 01b_parse_xbrl.py   (optional)
+│   ├── 02_run_analysis.py           v1.0.0
+│   ├── 04_extended_analysis.py      shared functions; sensitivity checks
+│   ├── 05_figures.py                v2.0.0 figures
+│   ├── 06_persistence_analysis.py   current analysis → results/persistence/
+│   └── 07_figures.py                current Figures 1–7 → figures/persistence/
+├── results/
+│   ├── persistence/                 current results
+│   └── extended/                    v2.0.0 results; Appendix F and fold assignments
+└── figures/
+    └── persistence/                 current figures
 ```
 
-### Files in `results/extended/`
+### Files in `results/persistence/`
 
 | File | Content |
 |---|---|
-| `table2_discrimination.csv`, `auc_differences.csv` | Table 2 and pairwise ROC-AUC differences |
-| `table3_classification.csv` | Table 3 |
-| `table4_calibration.csv`, `smote_effect.csv`, `brier_differences.csv` | Table 4 and related comparisons |
-| `table5_cost.csv`, `cost_differences.csv`, `flags.csv` | Table 5, cost differences, and firms flagged (Figure 4) |
-| `table6_conformal.csv` | Table 6, all models and nominal levels |
-| `table7_rolling.csv` | Table 7 |
-| `sensitivity.csv` | Appendix A (selected settings) and Appendix B |
-| `shap_by_status.csv` | Appendix C |
-| `fold_assignments.csv` | Cross-validation fold of each development observation |
-| `text_numbers.csv` | Other numbers quoted in the text |
-
-In the CSV files, `healthy` and `new` both refer to firms that were not
-distressed in the predictor year, and `X3c` is earnings before taxes / total
-assets.
+| `transitions.csv` | Table 2 |
+| `by_year.csv`, `levels.csv` | Table 3, yearly and mean values of all metrics |
+| `differences.csv` | Table 4 and Table C.1 |
+| `new_case_detection.csv` | Table 5 |
+| `scenarios.csv`, `scenario_differences.csv` | Table 6 |
+| `calibration.csv` | Table 7 |
+| `workload.csv` | Table 8 |
+| `conformal.csv`, `conformal_quantiles.csv`, `distribution_shift.csv` | Tables 9 and D.1–D.3 |
+| `altman_2x2.csv`, `interest_missing.csv` | Table 10 |
+| `ablation.csv`, `shap_stability.csv`, `shap_primary.csv`, `ratio_identities.csv` | Section 3.9 and Appendix E |
+| `roa_status_model.csv` | Coefficients of the `ROA × status` model |
 
 ## How to reproduce
 
@@ -101,16 +100,15 @@ The analysis runs entirely from the two derived files already in `data/`.
 python -m venv .venv && source .venv/bin/activate   # optional
 pip install -r requirements.txt
 cd scripts
-python 04_extended_analysis.py   # about 10 minutes on two CPU cores
-python 05_figures.py             # run after 04; writes PNG, TIFF (600 dpi) and PDF
+python 04_extended_analysis.py      # sensitivity checks, about 10 minutes on two CPU cores
+python 06_persistence_analysis.py   # main results, about 11 minutes
+python 07_figures.py                # run after 06; writes PNG, TIFF (600 dpi) and PDF
 ```
 
-Script 04 also writes `results/extended/extended.pkl`, an intermediate file
-that script 05 reads. It is not stored in the repository. All stochastic steps
-use random seed 42. The stored results were produced with Python 3.13,
-scikit-learn 1.8.0, XGBoost 3.3.0, imbalanced-learn 0.14.2, and SHAP 0.54.1.
-
-To reproduce the earlier specification, run `python 02_run_analysis.py`.
+Scripts 04 and 06 also write intermediate `.pkl` files that are not stored in
+the repository. All stochastic steps use random seed 42. The stored results were
+produced with Python 3.13, scikit-learn 1.8.0, XGBoost 3.3.0, imbalanced-learn
+0.14.2, and SHAP 0.54.1.
 
 ### Optional: rebuilding the data from source
 
